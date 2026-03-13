@@ -1,0 +1,66 @@
+{
+  "home": {
+    "eyebrow": "Template Next.js prêt pour la production",
+    "title": "Stabilisez la base une fois, au lieu de repartir de zéro à chaque projet.",
+    "subtitle": "Acme Pro conserve les décisions d'architecture qui prennent le plus de temps à fixer : routage localisé, contenu structuré, metadata, tests, automatisation et shell réutilisable.",
+    "primaryCta": "Explorer l'architecture",
+    "secondaryCta": "Voir les standards",
+    "sectionsHeading": "Commencez avec une structure qui tient l'échelle.",
+    "sectionsLead": "Les deux sections ci-dessous sont volontairement petites. Elles servent à valider le routage, la couche de contenu, la metadata et la navigation sans embarquer un domaine métier complet dans le template.",
+    "pillarsHeading": "Ce que le template fournit déjà",
+    "pillarsLead": "Le socle est volontairement chargé dès le départ avec les briques que les équipes repoussent souvent avant de devoir les rajouter plus tard."
+  },
+  "about": {
+    "intro": "Cette page sert de placeholder sûr pour votre présentation produit ou votre vue d'ensemble technique. Remplacez le texte, gardez la structure, et le reste du stack continuera de fonctionner pareil.",
+    "highlightLabel": "Note du template",
+    "principlesHeading": "Principes d'architecture",
+    "principlesLead": "Ce sont les patterns à préserver si vous voulez que le projet reste prévisible à mesure que les routes, les locales et les contributeurs augmentent.",
+    "checklistHeading": "Démarrage",
+    "checklistTitle": "À personnaliser d'abord",
+    "checklist": {
+      "one": "Remplacez les metadata Acme, le contenu OG et les libellés publics avant la première vraie mise en ligne.",
+      "two": "Remplacez les sections d'exemple dans content/ et lib/data/ par votre vrai modèle métier.",
+      "three": "Mettez à jour les tests après avoir changé les routes, les titres ou le comportement i18n."
+    }
+  },
+  "features": {
+    "intro": "L'objectif n'est pas de démontrer toutes les fonctionnalités possibles. Il est de garder en place les branchements de production qu'on finit souvent par réécrire de mémoire.",
+    "highlightLabel": "Note de livraison",
+    "stagesHeading": "Surfaces de livraison intégrées",
+    "stagesLead": "Ces standards sont volontairement pragmatiques. Ils couvrent les parties d'un nouveau projet qui finissent souvent improvisées au dernier moment.",
+    "commandsHeading": "Vérification",
+    "commandsTitle": "Gardez le workflow tel quel",
+    "commandsBody": "Exécutez les commandes standard avant de modifier le template et après avoir remplacé les placeholders. Elles sont déjà alignées avec la CI et le hook git.",
+    "outro": "Si votre vrai projet ajoute des routes ou des locales, gardez le sitemap, la metadata, le matcher du proxy et les tests synchronisés avec ces changements."
+  },
+  "config": {
+    "architecture": {
+      "routing": {
+        "label": "Routage centré sur la locale",
+        "desc": "Le layout de locale porte la metadata, les providers, la validation et le contrat html lang/dir."
+      },
+      "content": {
+        "label": "Contenu structuré",
+        "desc": "Les seeds stables et les JSON localisés restent séparés pour que la traduction ne casse pas la structure des routes."
+      },
+      "quality": {
+        "label": "Barrières qualité",
+        "desc": "Lint, typage strict, tests, formatage et CI sont branchés avant le travail fonctionnel."
+      }
+    },
+    "delivery": {
+      "metadata": {
+        "label": "Routes de metadata",
+        "desc": "Le sitemap, robots et la route d'image OG sont prêts pour de vraies URLs dès que vous définissez le domaine public."
+      },
+      "testing": {
+        "label": "Tests par couche",
+        "desc": "Couverture unitaire, composant et end-to-end démarrent avec un exemple qui fonctionne au lieu d'un dossier vide."
+      },
+      "automation": {
+        "label": "Hygiène de livraison",
+        "desc": "Husky, lint-staged et GitHub Actions appliquent les mêmes contrôles en local et en CI."
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --font-sans: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono:
+    "IBM Plex Mono", "SFMono-Regular", "Cascadia Code", Consolas, "Liberation Mono", monospace;
+
+  --paper: #f7f1e6;
+  --paper-muted: #efe6d8;
+  --panel: rgba(255, 255, 255, 0.72);
+  --panel-strong: rgba(255, 255, 255, 0.88);
+  --line: rgba(31, 36, 48, 0.12);
+  --line-strong: rgba(31, 36, 48, 0.24);
+
+  --ink: #1f2430;
+  --ink-soft: #5b6575;
+  --ink-muted: #7a8394;
+
+  --accent-cobalt: #2151d1;
+  --accent-teal: #0f7c72;
+  --accent-amber: #b76424;
+  --accent-coral: #b84040;
+
+  --shadow-soft: 0 24px 80px rgba(25, 38, 54, 0.08);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-muted: var(--paper-muted);
+  --color-panel: var(--panel);
+  --color-panel-strong: var(--panel-strong);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-muted: var(--ink-muted);
+  --color-accent-cobalt: var(--accent-cobalt);
+  --color-accent-teal: var(--accent-teal);
+  --color-accent-amber: var(--accent-amber);
+  --color-accent-coral: var(--accent-coral);
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+html {
+  color-scheme: light;
+  background-color: var(--paper);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(33, 81, 209, 0.08), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(183, 100, 36, 0.1), transparent 34%),
+    linear-gradient(180deg, #f9f4eb 0%, #f4eee2 100%);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  isolation: isolate;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.34;
+  background-image:
+    linear-gradient(rgba(31, 36, 48, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31, 36, 48, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: auto -12vw -16vh auto;
+  width: 46vw;
+  height: 46vw;
+  pointer-events: none;
+  z-index: -1;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--page-accent, var(--accent-cobalt)) 16%, transparent),
+    transparent 70%
+  );
+  filter: blur(8px);
+}
+
+html[data-decorative-effects="off"] body::before,
+html[data-decorative-effects="off"] body::after {
+  opacity: 0;
+}
+
+::selection {
+  background: rgba(33, 81, 209, 0.14);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--page-accent, var(--accent-cobalt)) 72%, white);
+  outline-offset: 3px;
+}
+
+.page-shell {
+  width: min(1120px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 1.75rem;
+  background: var(--panel);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.eyebrow {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.hero-title {
+  font-family: var(--font-display), serif;
+  font-size: clamp(3.25rem, 7vw, 6rem);
+  line-height: 0.94;
+  letter-spacing: -0.04em;
+}
+
+.section-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.7s ease both;
+  animation-delay: calc(var(--entry-i, 0) * 0.06s);
+}
+
+html[data-decorative-effects="off"] .animate-fade-in-up {
+  animation: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(31, 36, 48, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(31, 36, 48, 0.22);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(31, 36, 48, 0.32);
+}

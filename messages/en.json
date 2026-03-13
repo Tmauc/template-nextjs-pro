@@ -1,0 +1,66 @@
+{
+  "home": {
+    "eyebrow": "Next.js production template",
+    "title": "Ship the foundation once, not from scratch on every project.",
+    "subtitle": "Acme Pro keeps the architectural decisions that usually take the longest to settle: locale-aware routing, structured content, metadata, testing, automation, and a reusable shell.",
+    "primaryCta": "Explore the architecture",
+    "secondaryCta": "Review the defaults",
+    "sectionsHeading": "Start from structure that scales.",
+    "sectionsLead": "The two sections below are intentionally small. They exist to prove the routing, content layer, metadata, and navigation patterns without bringing domain baggage into the template.",
+    "pillarsHeading": "What already ships with the template",
+    "pillarsLead": "The stack is intentionally front-loaded with the pieces teams usually postpone and then retrofit later."
+  },
+  "about": {
+    "intro": "This page exists as a safe placeholder for your product story or architecture overview. Replace the copy, keep the structure, and the rest of the stack will continue to behave the same way.",
+    "highlightLabel": "Template note",
+    "principlesHeading": "Architecture principles",
+    "principlesLead": "These are the patterns to preserve if you want the project to stay predictable as routes, locales, and contributors increase.",
+    "checklistHeading": "Getting started",
+    "checklistTitle": "Customize this first",
+    "checklist": {
+      "one": "Replace Acme metadata, OG copy, and public-facing labels before the first real release.",
+      "two": "Swap the placeholder sections in content/ and lib/data/ with your real domain model.",
+      "three": "Update the tests after changing route names, headings, or locale behavior."
+    }
+  },
+  "features": {
+    "intro": "The goal is not to demonstrate every possible feature. It is to keep the hard-to-remember production wiring in place before application work begins.",
+    "highlightLabel": "Delivery note",
+    "stagesHeading": "Built-in delivery surfaces",
+    "stagesLead": "These defaults are intentionally practical. They cover the parts of a new project that usually end up reimplemented from memory.",
+    "commandsHeading": "Verification",
+    "commandsTitle": "Use the workflow as-is",
+    "commandsBody": "Run the standard checks before changing the template and after replacing the placeholders. The commands are already aligned with CI and the git hook setup.",
+    "outro": "If your real project adds routes or locales, keep the sitemap, metadata copy, proxy matcher, and tests in sync with those changes."
+  },
+  "config": {
+    "architecture": {
+      "routing": {
+        "label": "Locale-first routing",
+        "desc": "The locale layout owns metadata, providers, validation, and the html lang/dir contract."
+      },
+      "content": {
+        "label": "Structured content",
+        "desc": "Stable seed data and localized JSON stay separate so translation work does not break route structure."
+      },
+      "quality": {
+        "label": "Quality gates",
+        "desc": "Linting, type safety, tests, formatting, and CI are all wired before feature work starts."
+      }
+    },
+    "delivery": {
+      "metadata": {
+        "label": "Metadata routes",
+        "desc": "Sitemap, robots, and the OG image route are ready for real URLs as soon as you set your base domain."
+      },
+      "testing": {
+        "label": "Layered tests",
+        "desc": "Unit, component, and end-to-end coverage all start with one working example instead of an empty test folder."
+      },
+      "automation": {
+        "label": "Release hygiene",
+        "desc": "Husky, lint-staged, and GitHub Actions enforce the same checks locally and in CI."
+      }
+    }
+  }
+}

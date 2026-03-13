@@ -1,0 +1,14 @@
+{
+  "/about": {
+    "label": "About",
+    "desc": "Understand the template philosophy, locale strategy, and structured content approach.",
+    "tag": "Architecture",
+    "highlight": "This starter keeps the shell generic while preserving the real production patterns that matter."
+  },
+  "/features": {
+    "label": "Features",
+    "desc": "Review the built-in defaults for metadata, testing, automation, and delivery workflows.",
+    "tag": "Production",
+    "highlight": "Replace the placeholder copy, keep the pipeline, and start from a working baseline instead of a blank repository."
+  }
+}

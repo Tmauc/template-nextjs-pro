@@ -1,0 +1,14 @@
+{
+  "/about": {
+    "label": "À propos",
+    "desc": "Comprenez la philosophie du template, la stratégie de locale et l'approche de contenu structuré.",
+    "tag": "Architecture",
+    "highlight": "Ce starter reste générique en surface tout en conservant les vrais patterns utiles en production."
+  },
+  "/features": {
+    "label": "Fonctionnalités",
+    "desc": "Passez en revue les standards intégrés pour la metadata, les tests, l'automatisation et la livraison.",
+    "tag": "Production",
+    "highlight": "Remplacez le contenu d'exemple, gardez le pipeline, et partez d'une base qui fonctionne déjà."
+  }
+}

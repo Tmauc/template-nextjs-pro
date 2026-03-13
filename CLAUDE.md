@@ -1,7 +1,6 @@
 # template-nextjs-pro
 
-This repository is a reusable Next.js App Router starting point. It keeps the
-architecture patterns from `tobari-web`, but every domain concept has been
+This repository is a reusable Next.js App Router starting point. Every domain concept has been
 replaced with generic `acme` placeholders so the project is safe to reuse.
 
 ## Purpose

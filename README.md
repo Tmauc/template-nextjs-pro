@@ -1,8 +1,7 @@
 # template-nextjs-pro
 
 `template-nextjs-pro` is a reusable, production-ready Next.js 16 App Router
-starter built from the same architectural patterns as `tobari-web`, but without
-any Tobari-specific domain content.
+starter.
 
 It ships with a small generic `acme` application so you can verify routing,
 metadata, localization, testing, and automation immediately, then replace the

@@ -9,6 +9,9 @@ updates:
       time: "08:00"
       timezone: "Europe/Paris"
     open-pull-requests-limit: 5
+    # Same 7-day release age as pnpm-workspace.yaml (security updates are not delayed)
+    cooldown:
+      default-days: 7
     commit-message:
       prefix: "deps"
       prefix-development: "deps-dev"
@@ -40,6 +43,8 @@ updates:
       time: "08:30"
       timezone: "Europe/Paris"
     open-pull-requests-limit: 2
+    cooldown:
+      default-days: 7
     commit-message:
       prefix: "ci"
     pull-request-branch-name:

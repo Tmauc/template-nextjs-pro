@@ -15,7 +15,7 @@ placeholder content with your own.
 - Tailwind CSS v4
 - next-intl v4
 - GSAP and Three.js included in the stack
-- pnpm 10
+- Node 26 and pnpm 12, with hardened installs (see below)
 - ESLint flat config
 - Prettier
 - Vitest + Testing Library + jsdom
@@ -32,6 +32,19 @@ pnpm dev
 ```
 
 Default local URL: `http://localhost:3000`
+
+## Hardened installs
+
+- Node version: `.nvmrc` (local and CI); `engines.node` gives Vercel the major version.
+- pnpm is pinned in `devEngines.packageManager` and `packageManager` (Vercel only reads the
+  latter, with `ENABLE_EXPERIMENTAL_COREPACK=1` set in the project). Install it with
+  `npm install -g pnpm@12.22.0` (Node 26 no longer ships corepack). `npm install` is refused.
+- `pnpm-workspace.yaml`: no version younger than 7 days is installed, install scripts run only
+  for packages listed in `allowBuilds`, exotic sub-dependencies and trust downgrades are refused.
+- Urgent security fix: add `package@version` under `minimumReleaseAgeExclude` in the PR that
+  bumps it, with the date to remove the line.
+- CI actions are pinned to a commit SHA; Dependabot waits 7 days before proposing an update
+  (security updates are not delayed).
 
 The template starts with two locales:
 

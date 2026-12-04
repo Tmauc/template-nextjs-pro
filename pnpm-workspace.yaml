@@ -1,5 +1,19 @@
-onlyBuiltDependencies:
-  - "@parcel/watcher"
-  - "@swc/core"
-  - sharp
-  - unrs-resolver
+# No version published less than 7 days ago gets installed.
+# Urgent security fix: add "package@version" under minimumReleaseAgeExclude in the PR that
+# bumps it, with the date to remove the line.
+minimumReleaseAge: 10080 # 7 days, in minutes
+minimumReleaseAgeStrict: true
+minimumReleaseAgeIgnoreMissingTime: false
+
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 43200 # 30 days: only recent versions are checked
+blockExoticSubdeps: true
+
+# Install scripts are refused unless listed here (true = allowed to run).
+strictDepBuilds: true
+dangerouslyAllowAllBuilds: false
+allowBuilds:
+  "@parcel/watcher": true
+  "@swc/core": true
+  sharp: true
+  unrs-resolver: true
